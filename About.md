@@ -1,1 +1,0 @@
-ML Kit for Firebaseのサンプルです。
